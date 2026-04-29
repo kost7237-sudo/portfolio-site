@@ -1,0 +1,568 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дом — Волынкин Константин</title>
+  <meta
+    name="description"
+    content="Кейс Дом — имиджевый ролик для гипермаркета ДОМ в Екатеринбурге."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css?v=45">
+  <style>
+    body,
+    .page.dom-case-page {
+      background: #57666c;
+    }
+
+    .dom-case-page {
+      padding-bottom: 140px;
+    }
+
+    .dom-case-shell {
+      width: min(1400px, calc(100vw - 96px));
+      margin: 96px auto 0;
+    }
+
+    .dom-case-intro {
+      margin-bottom: 58px;
+    }
+
+    .dom-case-title {
+      margin: 0;
+      font-size: clamp(40px, 4.2vw, 54px);
+      line-height: 0.98;
+      font-weight: 700;
+      letter-spacing: -0.05em;
+    }
+
+    .dom-case-role {
+      margin: 10px 0 0;
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 14px;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+    }
+
+    .dom-case-hero {
+      margin: 0;
+    }
+
+    .dom-case-hero img,
+    .dom-case-video video,
+    .dom-case-local-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .dom-case-copy {
+      margin-top: 78px;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.35;
+      letter-spacing: -0.035em;
+    }
+
+    .dom-case-copy p {
+      margin: 0;
+      max-width: 100%;
+    }
+
+    .dom-case-video {
+      margin-top: 120px;
+    }
+
+    .dom-case-video video {
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #111111;
+    }
+
+    .dom-case-section {
+      margin-top: 110px;
+    }
+
+    .dom-case-section-title {
+      margin: 0 0 28px;
+      text-align: left;
+      font-size: 20px;
+      line-height: 1.08;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+    }
+
+    .dom-case-section[aria-labelledby="dom-breakdown-title"] .dom-case-section-title {
+      margin-bottom: 18px;
+    }
+
+    .dom-case-section[aria-labelledby="dom-breakdown-title"] .dom-case-video {
+      margin-top: 0;
+    }
+
+    .dom-case-stillshots {
+      position: relative;
+      width: 100vw;
+      margin-left: calc(50% - 50vw);
+      margin-top: 8px;
+    }
+
+    .dom-case-stillshots-viewport {
+      overflow-x: auto;
+      overflow-y: hidden;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      cursor: grab;
+      touch-action: pan-y;
+      user-select: none;
+    }
+
+    .dom-case-stillshots-viewport::-webkit-scrollbar {
+      display: none;
+    }
+
+    .dom-case-stillshots-viewport.is-dragging {
+      cursor: grabbing;
+    }
+
+    .dom-case-stillshots-track {
+      display: flex;
+      gap: 24px;
+      width: max-content;
+    }
+
+    .dom-case-still-card {
+      flex: 0 0 auto;
+      width: min(1040px, calc(100vw - 128px));
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: #111111;
+    }
+
+    .dom-case-still {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .dom-carousel-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      border: 0;
+      border-radius: 999px;
+      background: rgba(17, 17, 17, 0.72);
+      color: #ffffff;
+      font-size: 34px;
+      line-height: 1;
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+    }
+
+    .dom-carousel-arrow:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+
+    .dom-carousel-arrow-prev {
+      left: 20px;
+    }
+
+    .dom-carousel-arrow-next {
+      right: 20px;
+    }
+
+    .dom-case-local {
+      margin-top: 128px;
+    }
+
+    .dom-case-local-grid {
+      display: grid;
+      grid-template-columns: minmax(330px, 420px) minmax(0, 1fr);
+      gap: 54px;
+      align-items: center;
+    }
+
+    .dom-case-local-copy {
+      color: rgba(255, 255, 255, 0.78);
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.35;
+      letter-spacing: -0.035em;
+      align-self: center;
+      max-width: 420px;
+    }
+
+    .dom-case-local-copy p {
+      margin: 0;
+    }
+
+    .dom-case-local-media {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .dom-case-local-media .dom-case-local-top {
+      grid-column: 1 / -1;
+    }
+
+    .dom-case-local-trigger {
+      display: block;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: zoom-in;
+    }
+
+    .dom-case-local-trigger img {
+      width: 100%;
+    }
+
+    .dom-lightbox {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.88);
+      padding: 32px;
+      z-index: 50;
+    }
+
+    .dom-lightbox.is-open {
+      display: flex;
+    }
+
+    .dom-lightbox-panel {
+      position: relative;
+      max-width: min(1320px, calc(100vw - 80px));
+      max-height: calc(100vh - 80px);
+    }
+
+    .dom-lightbox-image {
+      display: block;
+      max-width: 100%;
+      max-height: calc(100vh - 80px);
+      width: auto;
+      height: auto;
+    }
+
+    .dom-lightbox-close {
+      position: absolute;
+      top: -18px;
+      right: -18px;
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      font: inherit;
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    @media (max-width: 900px) {
+      .dom-case-shell {
+        width: calc(100vw - 48px);
+        margin-top: 74px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .dom-case-shell {
+        width: calc(100vw - 32px);
+      }
+
+      .dom-case-copy,
+      .dom-case-local-copy {
+        font-size: 16px;
+      }
+
+      .dom-case-stillshots-track {
+        gap: 16px;
+      }
+
+      .dom-case-still-card {
+        width: calc(100vw - 56px);
+      }
+
+      .dom-carousel-arrow {
+        width: 44px;
+        height: 44px;
+        font-size: 28px;
+      }
+
+      .dom-carousel-arrow-prev {
+        left: 12px;
+      }
+
+      .dom-carousel-arrow-next {
+        right: 12px;
+      }
+
+      .dom-case-video,
+      .dom-case-section,
+      .dom-case-local {
+        margin-top: 72px;
+      }
+
+      .dom-case-local-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+
+      .dom-case-local-copy {
+        max-width: 100%;
+      }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <main class="page dom-case-page">
+    <div class="site-nav-shell">
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="cases.html" aria-current="page">Кейсы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+
+    <div class="dom-case-shell">
+      <header class="dom-case-intro">
+        <h1 class="dom-case-title">Дом</h1>
+        <p class="dom-case-role">Роль на проекте: creative producer / compositing / cleanup</p>
+      </header>
+
+      <figure class="dom-case-hero">
+        <img src="public/cases/dom-ai/hero.png" alt="Кейс Дом">
+      </figure>
+
+      <section class="dom-case-copy" aria-label="Описание кейса">
+        <p>
+          Имиджевый ролик для гипермаркета ДОМ в Екатеринбурге. В основе идеи — узнаваемые
+          объекты городской инфраструктуры, которые буквально становятся частью домашнего
+          пространства.
+        </p>
+      </section>
+
+      <section class="dom-case-video" aria-label="Preview">
+        <video controls preload="metadata" playsinline>
+          <source src="public/cases/dom-ai/preview.mp4" type="video/mp4">
+        </video>
+      </section>
+
+      <section class="dom-case-section" aria-labelledby="dom-stillshots-title">
+        <h2 class="dom-case-section-title" id="dom-stillshots-title">Stillshots</h2>
+        <div class="dom-case-stillshots" data-dom-carousel>
+          <button class="dom-carousel-arrow dom-carousel-arrow-prev" type="button" data-carousel-prev aria-label="Прокрутить Stillshots назад">&#8249;</button>
+          <div class="dom-case-stillshots-viewport" data-carousel-viewport>
+            <div class="dom-case-stillshots-track">
+              <figure class="dom-case-still-card">
+                <img class="dom-case-still" src="public/cases/dom-ai/still1.png" alt="Stillshot 1">
+              </figure>
+              <figure class="dom-case-still-card">
+                <img class="dom-case-still" src="public/cases/dom-ai/still2.png" alt="Stillshot 2">
+              </figure>
+              <figure class="dom-case-still-card">
+                <img class="dom-case-still" src="public/cases/dom-ai/still3.png" alt="Stillshot 3">
+              </figure>
+            </div>
+          </div>
+          <button class="dom-carousel-arrow dom-carousel-arrow-next" type="button" data-carousel-next aria-label="Прокрутить Stillshots вперед">&#8250;</button>
+        </div>
+      </section>
+
+      <section class="dom-case-section" aria-labelledby="dom-breakdown-title">
+        <h2 class="dom-case-section-title" id="dom-breakdown-title">VFX breakdown</h2>
+        <div class="dom-case-video">
+          <video controls preload="metadata" playsinline>
+            <source src="public/cases/dom-ai/breakdown.mp4" type="video/mp4">
+          </video>
+        </div>
+      </section>
+
+        <section class="dom-case-local" aria-label="Local Version">
+        <div class="dom-case-local-grid">
+          <div class="dom-case-local-copy">
+            <p>
+              Для челябинского филиала мы создали отдельную версию ролика с локальными
+              достопримечательностями. Внутри дома появились вантовый мост, аэропорт Челябинска
+              и городской стадион. Та же концепция, но новый город.
+            </p>
+          </div>
+
+          <div class="dom-case-local-media">
+            <button class="dom-case-local-trigger dom-case-local-top" type="button" data-full="public/cases/dom-ai/local1.png" aria-label="Увеличить кадр Local Version 1">
+              <img src="public/cases/dom-ai/local1.png" alt="Local version 1">
+            </button>
+            <button class="dom-case-local-trigger" type="button" data-full="public/cases/dom-ai/local2.png" aria-label="Увеличить кадр Local Version 2">
+              <img src="public/cases/dom-ai/local2.png" alt="Local version 2">
+            </button>
+            <button class="dom-case-local-trigger" type="button" data-full="public/cases/dom-ai/local3.png" aria-label="Увеличить кадр Local Version 3">
+              <img src="public/cases/dom-ai/local3.png" alt="Local version 3">
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="dom-lightbox" id="dom-lightbox" aria-hidden="true">
+    <div class="dom-lightbox-panel">
+      <button class="dom-lightbox-close" type="button" aria-label="Закрыть увеличенное изображение">×</button>
+      <img class="dom-lightbox-image" id="dom-lightbox-image" alt="">
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const lightbox = document.getElementById("dom-lightbox");
+      const lightboxImage = document.getElementById("dom-lightbox-image");
+      const closeButton = lightbox.querySelector(".dom-lightbox-close");
+      const localTriggers = document.querySelectorAll(".dom-case-local-trigger");
+
+      const closeLightbox = () => {
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+        lightboxImage.removeAttribute("src");
+        lightboxImage.removeAttribute("alt");
+      };
+
+      localTriggers.forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const image = trigger.querySelector("img");
+          lightboxImage.src = trigger.dataset.full;
+          lightboxImage.alt = image.alt;
+          lightbox.classList.add("is-open");
+          lightbox.setAttribute("aria-hidden", "false");
+        });
+      });
+
+      closeButton.addEventListener("click", closeLightbox);
+
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) {
+          closeLightbox();
+        }
+      });
+
+      window.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && lightbox.classList.contains("is-open")) {
+          closeLightbox();
+        }
+      });
+
+      const carousel = document.querySelector("[data-dom-carousel]");
+
+      if (carousel) {
+        const viewport = carousel.querySelector("[data-carousel-viewport]");
+        const prevButton = carousel.querySelector("[data-carousel-prev]");
+        const nextButton = carousel.querySelector("[data-carousel-next]");
+        const track = carousel.querySelector(".dom-case-stillshots-track");
+
+        const getStep = () => {
+          const card = track.querySelector(".dom-case-still-card");
+          const gap = parseFloat(window.getComputedStyle(track).gap || "0");
+          return card ? card.getBoundingClientRect().width + gap : viewport.clientWidth * 0.9;
+        };
+
+        const updateButtons = () => {
+          const maxScroll = viewport.scrollWidth - viewport.clientWidth - 1;
+          prevButton.disabled = viewport.scrollLeft <= 2;
+          nextButton.disabled = viewport.scrollLeft >= maxScroll;
+        };
+
+        const scrollByStep = (direction) => {
+          viewport.scrollBy({ left: direction * getStep(), behavior: "smooth" });
+        };
+
+        prevButton.addEventListener("click", () => scrollByStep(-1));
+        nextButton.addEventListener("click", () => scrollByStep(1));
+
+        viewport.addEventListener("scroll", updateButtons, { passive: true });
+        window.addEventListener("resize", updateButtons);
+
+        let isDragging = false;
+        let dragStartX = 0;
+        let dragStartScroll = 0;
+
+        const stopDrag = (event) => {
+          if (!isDragging) {
+            return;
+          }
+
+          isDragging = false;
+          viewport.classList.remove("is-dragging");
+
+          if (event && viewport.releasePointerCapture && event.pointerId !== undefined) {
+            try {
+              viewport.releasePointerCapture(event.pointerId);
+            } catch (error) {
+              /* noop */
+            }
+          }
+
+          updateButtons();
+        };
+
+        viewport.addEventListener("pointerdown", (event) => {
+          if (event.pointerType === "mouse" && event.button !== 0) {
+            return;
+          }
+
+          isDragging = true;
+          dragStartX = event.clientX;
+          dragStartScroll = viewport.scrollLeft;
+          viewport.classList.add("is-dragging");
+
+          if (viewport.setPointerCapture) {
+            viewport.setPointerCapture(event.pointerId);
+          }
+        });
+
+        viewport.addEventListener("pointermove", (event) => {
+          if (!isDragging) {
+            return;
+          }
+
+          const deltaX = event.clientX - dragStartX;
+          viewport.scrollLeft = dragStartScroll - deltaX;
+        });
+
+        viewport.addEventListener("pointerup", stopDrag);
+        viewport.addEventListener("pointercancel", stopDrag);
+        viewport.addEventListener("pointerleave", (event) => {
+          if (event.pointerType === "mouse") {
+            stopDrag(event);
+          }
+        });
+
+        viewport.addEventListener("dragstart", (event) => event.preventDefault());
+
+        updateButtons();
+      }
+    })();
+  </script>
+</body>
+</html>
+
+
+
+

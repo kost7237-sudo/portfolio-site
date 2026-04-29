@@ -1,0 +1,823 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ГРИНВИЧ — Волынкин Константин</title>
+  <meta
+    name="description"
+    content="Кейс ГРИНВИЧ — CG-маскот для торгового центра в Екатеринбурге."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css?v=45">
+  <style>
+    body,
+    .page.grx-page {
+      background: #9F2428;
+    }
+
+    .grx-page {
+      padding-bottom: 0;
+    }
+
+    .grx-frame {
+      width: min(1518px, calc(100vw - 120px));
+      margin: 92px auto 0;
+    }
+
+.grx-intro {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 0;
+  text-align: left;
+}
+
+    .grx-title {
+      margin: 0;
+      font-size: clamp(46px, 4.4vw, 62px);
+      line-height: 0.96;
+      font-weight: 700;
+      letter-spacing: -0.05em;
+    }
+
+    .grx-role {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 16px;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+    }
+
+    .grx-hero {
+      margin: -64px 0 0;
+    }
+
+    .grx-hero img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .grx-dark-band {
+      width: 100vw;
+      margin: 0 0 0 calc(50% - 50vw);
+      background: #0A0A0A;
+      padding: 0 0 132px;
+    }
+
+    .grx-dark-shell {
+      width: min(1518px, calc(100vw - 120px));
+      margin: 0 auto;
+    }
+
+    .grx-copy {
+      margin-top: 0;
+      background: transparent;
+    }
+
+    .grx-copy-inner {
+      width: 100%;
+      margin: 0;
+      padding: 112px 0 56px;
+      display: grid;
+      gap: 34px;
+      justify-items: start;
+    }
+
+    .grx-copy p {
+      width: 100%;
+      max-width: none;
+      margin: 0;
+      text-align: left;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.35;
+      font-weight: 400;
+      letter-spacing: -0.035em;
+    }
+
+    .grx-note {
+      width: 100%;
+      max-width: none;
+      margin: 0;
+      text-align: left;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.35;
+      font-weight: 400;
+      letter-spacing: -0.035em;
+    }
+
+    .grx-section {
+      margin-top: 132px;
+    }
+
+    .grx-section-title {
+      margin: 0 0 30px;
+      text-align: left;
+      font-size: 28px;
+      line-height: 1.06;
+      font-weight: 400;
+      letter-spacing: -0.03em;
+    }
+
+    .grx-note {
+      max-width: 100%;
+      margin: 0 0 30px;
+      text-align: left;
+    }
+
+    .grx-preview {
+      width: 100%;
+      margin: 0;
+    }
+
+    .grx-preview video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #111111;
+    }
+
+    .grx-site img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .grx-site {
+      width: 100%;
+    }
+
+.grx-carousel-shell {
+  position: relative;
+}
+
+.grx-bleed-carousel {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+.grx-bleed-carousel .grx-carousel-stage {
+  padding: 0;
+}
+
+.grx-carousel-stage {
+  overflow-x: auto;
+  overflow-y: hidden;
+      scrollbar-width: none;
+      cursor: grab;
+      user-select: none;
+      touch-action: pan-y;
+    }
+
+    .grx-carousel-stage::-webkit-scrollbar {
+      display: none;
+    }
+
+    .grx-carousel-stage.is-dragging {
+      cursor: grabbing;
+    }
+
+    .grx-carousel-track {
+      display: flex;
+      gap: 0;
+      width: max-content;
+    }
+
+    .grx-carousel-card {
+      flex: 0 0 auto;
+    }
+
+    .grx-carousel-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .grx-process-card {
+      width: 35vw;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+
+    .grx-process-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .grx-process-single {
+      width: 100%;
+      margin: 0;
+    }
+
+    .grx-process-single img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .grx-collab-card-wide,
+    .grx-collab-card-half {
+      width: 35vw;
+    }
+
+    .grx-carousel-button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+      width: 52px;
+      height: 52px;
+      border: 0;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font: inherit;
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .grx-carousel-button:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .grx-carousel-button:active {
+      transform: translateY(-50%) scale(0.98);
+    }
+
+.grx-carousel-button-prev {
+  left: -26px;
+}
+
+.grx-carousel-button-next {
+  right: -26px;
+}
+
+.grx-bleed-carousel .grx-carousel-button-prev {
+  left: 24px;
+}
+
+.grx-bleed-carousel .grx-carousel-button-next {
+  right: 24px;
+}
+
+    .grx-offline-band {
+      width: 100vw;
+      margin: 0 0 0 calc(50% - 50vw);
+      background: #0A0A0A;
+      padding: 80px 0 0;
+    }
+
+    .grx-offline-shell {
+      width: min(1518px, calc(100vw - 120px));
+      margin: 0 auto;
+      background: #0A0A0A;
+    }
+
+    .grx-offline-title {
+      margin: 0;
+      text-align: left;
+      font-size: 28px;
+      line-height: 1.06;
+      font-weight: 400;
+      letter-spacing: -0.03em;
+    }
+
+    .grx-offline-note {
+      margin: 18px 0 56px;
+      max-width: 760px;
+      text-align: left;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.35;
+      font-weight: 400;
+      letter-spacing: -0.035em;
+    }
+
+    .grx-offline-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      width: 70%;
+      margin: 0 auto;
+      gap: 26px;
+      background: #0A0A0A;
+    }
+
+    .grx-offline-grid .grx-offline-single {
+      grid-column: 1 / -1;
+      width: 150%;
+      max-width: none;
+      margin-left: -25%;
+      margin-bottom: -128px;
+    }
+
+    .grx-offline-grid img,
+    .grx-offline-bottom img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .grx-offline-bottom {
+      width: min(1280px, 90%);
+      margin: 64px auto -2px;
+      background: #0A0A0A;
+    }
+
+    .grx-stills-band {
+      width: 100vw;
+      margin: 0 0 0 calc(50% - 50vw);
+      background: #0A0A0A;
+      padding: 0;
+    }
+
+    .grx-stills-shell {
+      width: min(1320px, calc(100vw - 160px));
+      margin: 0 auto;
+      background: #0A0A0A;
+    }
+
+    .grx-stills-title {
+      margin: 0;
+      text-align: left;
+      font-size: 28px;
+      line-height: 1.06;
+      font-weight: 400;
+      letter-spacing: -0.03em;
+    }
+
+    .grx-stills-note {
+      margin: 18px 0 40px;
+      max-width: 760px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 18px;
+      line-height: 1.44;
+      letter-spacing: -0.02em;
+    }
+
+    .grx-stills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+      width: 100vw;
+      margin-left: calc(50% - 50vw);
+    }
+
+    .grx-stills-bottom {
+      width: 100vw;
+      margin: 0 0 -2px calc(50% - 50vw);
+      background: #9F2428;
+      padding: 56px 0 0;
+    }
+
+    .grx-stills-bottom img {
+      display: block;
+      width: min(1298px, calc(100vw - 140px));
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .grx-stills-grid button {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: zoom-in;
+    }
+
+    .grx-stills-grid img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .grx-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      background: rgba(0, 0, 0, 0.92);
+    }
+
+    .grx-lightbox.is-open {
+      display: flex;
+    }
+
+    .grx-lightbox img {
+      display: block;
+      max-width: min(92vw, 1680px);
+      max-height: 88vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .grx-lightbox-close {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      border: 0;
+      background: transparent;
+      color: #ffffff;
+      font: inherit;
+      font-size: 40px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    @media (max-width: 1100px) {
+      .grx-frame {
+        width: calc(100vw - 64px);
+        margin-top: 72px;
+      }
+
+      .grx-intro {
+        margin-top: 16px;
+      }
+
+      .grx-dark-shell {
+        width: calc(100vw - 64px);
+      }
+
+      .grx-copy-inner {
+        padding: 64px 0 68px;
+      }
+
+      .grx-copy p {
+        width: calc(100% - 96px);
+      }
+
+      .grx-section-title {
+        font-size: 24px;
+      }
+
+      .grx-offline-shell {
+        width: calc(100vw - 64px);
+      }
+
+      .grx-stills-shell {
+        width: calc(100vw - 64px);
+      }
+
+      .grx-offline-title {
+        font-size: 24px;
+      }
+
+      .grx-process-card {
+        width: min(490px, calc(100vw - 120px));
+      }
+
+      .grx-collab-card-wide,
+      .grx-collab-card-half {
+        width: min(462px, calc(100vw - 120px));
+      }
+
+      .grx-carousel-button-prev {
+        left: -12px;
+      }
+
+      .grx-carousel-button-next {
+        right: -12px;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .grx-frame {
+        width: calc(100vw - 32px);
+      }
+
+      .grx-intro {
+        margin-top: 12px;
+      }
+
+      .grx-dark-shell {
+        width: calc(100vw - 32px);
+      }
+
+      .grx-title {
+        font-size: 38px;
+      }
+
+      .grx-role {
+        font-size: 14px;
+      }
+
+      .grx-copy-inner {
+        padding: 40px 0 44px;
+        gap: 24px;
+      }
+
+      .grx-copy p {
+        width: calc(100% - 40px);
+      }
+
+      .grx-preview,
+      .grx-site {
+        width: 100%;
+      }
+
+      .grx-offline-shell {
+        width: calc(100vw - 32px);
+      }
+
+      .grx-offline-title {
+        font-size: 22px;
+      }
+
+      .grx-offline-note {
+        margin-bottom: 32px;
+      }
+
+      .grx-offline-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 18px;
+      }
+
+      .grx-offline-grid .grx-offline-single {
+        margin-bottom: -72px;
+      }
+
+      .grx-stills-shell {
+        width: calc(100vw - 32px);
+      }
+
+      .grx-stills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .grx-stills-note {
+        font-size: 15px;
+      }
+
+      .grx-offline-bottom {
+        width: 100%;
+        margin-top: 40px;
+      }
+
+      .grx-stills-bottom {
+        width: 100%;
+        margin-top: 40px;
+      }
+
+      .grx-process-card,
+      .grx-collab-card-wide,
+      .grx-collab-card-half {
+        width: 100vw;
+      }
+
+      .grx-carousel-button {
+        width: 44px;
+        height: 44px;
+      }
+
+      .grx-carousel-button-prev {
+        left: 8px;
+      }
+
+      .grx-carousel-button-next {
+        right: 8px;
+      }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <main class="page grx-page">
+    <div class="site-nav-shell">
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="cases.html" aria-current="page">Кейсы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+
+    <div class="grx-frame">
+      <header class="grx-intro">
+        <h1 class="grx-title">ГРИНВИЧ</h1>
+        <p class="grx-role">Роль на проекте: creative producer / compositing / cleanup / art-direction</p>
+      </header>
+
+      <figure class="grx-hero">
+        <img src="public/cases/grinvich-ai/cover-5.png" alt="ГРИНВИЧ" loading="eager">
+      </figure>
+    </div>
+
+    <section class="grx-dark-band">
+      <div class="grx-dark-shell">
+      <section class="grx-copy" aria-label="Описание кейса">
+        <div class="grx-copy-inner">
+          <p>
+            CG-маскот для торгового центра «Гринвич» в Екатеринбурге. Мы разработали оригинального персонажа — зелёного пушистого маскота,
+            который со временем стал узнаваемым образом торгового центра. За год с небольшим выпустили с ним много различного контента:
+            от коротких роликов для соцсетей до двух крупных новогодних кампаний.
+          </p>
+          <p>
+            Персонаж существует не только в рекламе, но и внутри самой среды «Гринвича»: появляется в праздничных локациях, взаимодействует
+            с пространством и посетителями, живёт в сюжетах, связанных с атмосферой торгового центра. Кроме digital-, ТВ- и outdoor-форматов,
+            образ используется и офлайн — в навигации внутри ТЦ, на промо-материалах и мерче.
+          </p>
+        </div>
+      </section>
+
+      <section class="grx-section">
+        <figure class="grx-process-single">
+                    <img src="public/cases/grinvich-ai/process-new4.png" alt="Process" loading="lazy">
+        </figure>
+      </section>
+
+      <section class="grx-section">
+        <div class="grx-preview">
+          <video
+            src="public/cases/grinvich-ai/preview.mp4"
+            controls
+            playsinline
+            preload="metadata"
+          ></video>
+        </div>
+      </section>
+
+      <section class="grx-section">
+        <p class="grx-note">Провели три коллаборации с брендами Pims и Duo, а также с футбольным клубом Урал.</p>
+    <div class="grx-carousel-shell grx-bleed-carousel" data-carousel>
+          <button class="grx-carousel-button grx-carousel-button-prev" type="button" aria-label="Прокрутить Collaboration влево" data-carousel-prev>
+            &#8249;
+          </button>
+          <div class="grx-carousel-stage" data-carousel-track>
+            <div class="grx-carousel-track">
+              <figure class="grx-carousel-card grx-collab-card-wide">
+                <img src="public/cases/grinvich-ai/collab2.png" alt="Collaboration 2" loading="lazy">
+              </figure>
+              <figure class="grx-carousel-card grx-collab-card-half">
+                <img src="public/cases/grinvich-ai/collab1.png" alt="Collaboration 1" loading="lazy">
+              </figure>
+              <figure class="grx-carousel-card grx-collab-card-half">
+                <img src="public/cases/grinvich-ai/collab3.png" alt="Collaboration 3" loading="lazy">
+              </figure>
+            </div>
+          </div>
+          <button class="grx-carousel-button grx-carousel-button-next" type="button" aria-label="Прокрутить Collaboration вправо" data-carousel-next>
+            &#8250;
+          </button>
+        </div>
+      </section>
+      </div>
+    </section>
+
+    <section class="grx-offline-band" aria-label="Offline/online">
+      <div class="grx-offline-shell">
+        <p class="grx-offline-note">В течении 14ти месяцев запустили более 6ти рекламных кампаний, включая две большие новогодние рекламные кампании.</p>
+        <div class="grx-offline-grid">
+          <img class="grx-offline-single" src="public/cases/grinvich-ai/3d-screen-3.png" alt="Offline and online 3D screen" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="grx-stills-band" aria-labelledby="grx-stills-title">
+      <div class="grx-stills-shell">
+        <div class="grx-stills-grid">
+          <button type="button" data-lightbox-image="public/cases/grinvich-ai/Stillshots1.png" aria-label="Открыть Stillshot 1">
+            <img src="public/cases/grinvich-ai/Stillshots1.png" alt="Stillshot 1" loading="lazy">
+          </button>
+          <button type="button" data-lightbox-image="public/cases/grinvich-ai/Stillshots2.png" aria-label="Открыть Stillshot 2">
+            <img src="public/cases/grinvich-ai/Stillshots2.png" alt="Stillshot 2" loading="lazy">
+          </button>
+          <button type="button" data-lightbox-image="public/cases/grinvich-ai/Stillshots3.png" aria-label="Открыть Stillshot 3">
+            <img src="public/cases/grinvich-ai/Stillshots3.png" alt="Stillshot 3" loading="lazy">
+          </button>
+          <button type="button" data-lightbox-image="public/cases/grinvich-ai/Stillshots4.png" aria-label="Открыть Stillshot 4">
+            <img src="public/cases/grinvich-ai/Stillshots4.png" alt="Stillshot 4" loading="lazy">
+          </button>
+        </div>
+        <figure class="grx-stills-bottom">
+          <img src="public/cases/grinvich-ai/offline-bottom.png" alt="Offline and online site block" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <div class="grx-lightbox" id="grx-lightbox" aria-hidden="true">
+      <button class="grx-lightbox-close" type="button" aria-label="Закрыть">×</button>
+      <img src="" alt="">
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const shells = document.querySelectorAll("[data-carousel]");
+
+      shells.forEach(function (shell) {
+        const track = shell.querySelector("[data-carousel-track]");
+        const next = shell.querySelector("[data-carousel-next]");
+        const prev = shell.querySelector("[data-carousel-prev]");
+
+        if (!track || !next || !prev) return;
+
+        function getStep() {
+          return Math.max(track.clientWidth * 0.78, 320);
+        }
+
+        next.addEventListener("click", function () {
+          track.scrollBy({ left: getStep(), behavior: "smooth" });
+        });
+
+        prev.addEventListener("click", function () {
+          track.scrollBy({ left: -getStep(), behavior: "smooth" });
+        });
+
+        let isDown = false;
+        let startX = 0;
+        let startScrollLeft = 0;
+
+        track.addEventListener("mousedown", function (event) {
+          isDown = true;
+          startX = event.pageX;
+          startScrollLeft = track.scrollLeft;
+          track.classList.add("is-dragging");
+        });
+
+        window.addEventListener("mouseup", function () {
+          isDown = false;
+          track.classList.remove("is-dragging");
+        });
+
+        track.addEventListener("mouseleave", function () {
+          isDown = false;
+          track.classList.remove("is-dragging");
+        });
+
+        track.addEventListener("mousemove", function (event) {
+          if (!isDown) return;
+          event.preventDefault();
+          track.scrollLeft = startScrollLeft - (event.pageX - startX);
+        });
+      });
+
+      const lightbox = document.getElementById("grx-lightbox");
+      const lightboxImage = lightbox ? lightbox.querySelector("img") : null;
+      const lightboxClose = lightbox ? lightbox.querySelector(".grx-lightbox-close") : null;
+      const zoomButtons = document.querySelectorAll("[data-lightbox-image]");
+
+      function closeLightbox() {
+        if (!lightbox || !lightboxImage) return;
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+        lightboxImage.src = "";
+        lightboxImage.alt = "";
+      }
+
+      zoomButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          if (!lightbox || !lightboxImage) return;
+          const src = button.getAttribute("data-lightbox-image");
+          const image = button.querySelector("img");
+          lightboxImage.src = src || "";
+          lightboxImage.alt = image ? image.alt : "";
+          lightbox.classList.add("is-open");
+          lightbox.setAttribute("aria-hidden", "false");
+        });
+      });
+
+      if (lightboxClose) {
+        lightboxClose.addEventListener("click", closeLightbox);
+      }
+
+      if (lightbox) {
+        lightbox.addEventListener("click", function (event) {
+          if (event.target === lightbox) closeLightbox();
+        });
+      }
+
+      window.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeLightbox();
+      });
+
+    })();
+  </script>
+</body>
+</html>
+
+
+
+

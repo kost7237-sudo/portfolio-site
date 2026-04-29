@@ -1,0 +1,159 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YesDress — Волынкин Константин</title>
+    <meta name="description" content="Кейс YesDress: креативный продакшн, арт-дирекшн и моушн-айдентика Константина Волынкина.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=45">
+    <style>
+      body {
+        background: #2A2F2E;
+        color: #fff;
+      }
+
+      .yesdress-case {
+        width: min(1518px, calc(100vw - 120px));
+        margin: 150px auto 0;
+        padding-bottom: 140px;
+      }
+
+      .yesdress-heading {
+        margin-bottom: 72px;
+      }
+
+      .yesdress-heading h1 {
+        margin: 0;
+        font-size: clamp(44px, 4.2vw, 72px);
+        line-height: 0.95;
+        font-weight: 700;
+        letter-spacing: -0.055em;
+        text-transform: uppercase;
+      }
+
+      .yesdress-heading p {
+        margin: 20px 0 0;
+        font-size: clamp(15px, 1vw, 18px);
+        line-height: 1.35;
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      .yesdress-stack {
+        display: grid;
+        gap: 112px;
+      }
+
+      .yesdress-media,
+      .yesdress-copy {
+        margin: 0;
+      }
+
+      .yesdress-media img,
+      .yesdress-media video,
+      .yesdress-stills img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+    .yesdress-copy {
+      max-width: 100%;
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.35;
+      letter-spacing: -0.035em;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+      .yesdress-stills {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0;
+        margin-top: 112px;
+      }
+
+      .yesdress-stills .wide {
+        grid-column: 1 / -1;
+      }
+
+      @media (max-width: 820px) {
+        .yesdress-case {
+          width: min(100% - 32px, 1518px);
+          margin-top: 112px;
+          padding-bottom: 96px;
+        }
+
+        .yesdress-heading {
+          margin-bottom: 48px;
+        }
+
+        .yesdress-stack {
+          gap: 72px;
+        }
+
+      .yesdress-copy {
+        font-size: clamp(16px, 4.5vw, 22px);
+      }
+
+        .yesdress-stills {
+          grid-template-columns: 1fr;
+          margin-top: 72px;
+        }
+      }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+  <body>
+  <div class="site-nav-shell">
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="about.html">Обо мне</a>
+      <a href="cases.html" aria-current="page">Кейсы</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </div>
+
+    <main class="yesdress-case">
+      <header class="yesdress-heading">
+        <h1>YESDRESS</h1>
+        <p>Роль на проекте: creative producer / art-direction / motion</p>
+      </header>
+
+      <div class="yesdress-stack">
+        <figure class="yesdress-media">
+          <img src="public/cases/yesdress/cover.png" alt="YesDress">
+        </figure>
+
+        <p class="yesdress-copy">
+          Визуальная и моушн-айдентика для медиа-проекта о моде, трендах и культуре.
+          Графика для проекта помогала собрать его визуальный образ и задать современный,
+          динамичный тон в кадре.
+        </p>
+
+        <figure class="yesdress-media">
+          <video src="public/cases/yesdress/video.mp4" poster="public/cases/yesdress/video-poster.png" controls playsinline preload="metadata"></video>
+        </figure>
+
+        <figure class="yesdress-media">
+          <img src="public/cases/yesdress/comp-2.gif" alt="YesDress Comp 2">
+        </figure>
+      </div>
+
+      <section class="yesdress-stills" aria-label="YesDress stills">
+        <img src="public/cases/yesdress/still-1.png" alt="YesDress still 1">
+        <img src="public/cases/yesdress/still-2.png" alt="YesDress still 2">
+        <img class="wide" src="public/cases/yesdress/comp-4.gif" alt="YesDress Comp 4">
+        <img class="wide" src="public/cases/yesdress/still-3.png" alt="YesDress still 3">
+        <img class="wide" src="public/cases/yesdress/final-frame.png" alt="YesDress final frame">
+      </section>
+    </main>
+  </body>
+</html>
+
+
+
+
+

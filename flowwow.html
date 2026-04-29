@@ -1,0 +1,203 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowwow — Волынкин Константин</title>
+  <meta
+    name="description"
+    content="Кейс Flowwow — visual effects, CGI environment, compositing."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css?v=45">
+  <style>
+    body {
+      background: #101d26;
+    }
+
+    .flowwow-page {
+      min-height: 100vh;
+      background: #101d26;
+      padding-bottom: 150px;
+    }
+
+    .flowwow-shell {
+      width: min(1320px, calc(100vw - 96px));
+      margin: 128px auto 0;
+    }
+
+    .flowwow-intro {
+      margin-bottom: 54px;
+    }
+
+    .flowwow-title {
+      margin: 0 0 10px;
+      color: #ffffff;
+      font-size: clamp(44px, 4.2vw, 72px);
+      line-height: 0.95;
+      font-weight: 700;
+      letter-spacing: -0.055em;
+    }
+
+    .flowwow-role {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: clamp(15px, 1vw, 18px);
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+    }
+
+    .flowwow-hero,
+    .flowwow-video,
+    .flowwow-breakdown,
+    .flowwow-motion {
+      margin: 0;
+    }
+
+    .flowwow-hero img,
+    .flowwow-video video,
+    .flowwow-breakdown img,
+    .flowwow-motion img {
+      display: block;
+      width: 100%;
+    }
+
+    .flowwow-hero img,
+    .flowwow-breakdown img,
+    .flowwow-motion img {
+      height: auto;
+    }
+
+    .flowwow-copy {
+      width: 100%;
+      margin: 78px 0 0;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.35;
+      font-weight: 400;
+      letter-spacing: -0.035em;
+    }
+
+    .flowwow-section {
+      margin-top: 142px;
+    }
+
+    .flowwow-section-title {
+      margin: 0 0 28px;
+      color: #ffffff;
+      font-size: clamp(25px, 2vw, 38px);
+      line-height: 1.05;
+      font-weight: 500;
+      letter-spacing: -0.045em;
+    }
+
+    .flowwow-preview {
+      width: min(820px, 72vw);
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .flowwow-video video {
+      height: auto;
+      background: #0a0a0a;
+    }
+
+    .flowwow-breakdown {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 34px;
+    }
+
+    .flowwow-motion {
+      width: min(1040px, 100%);
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    @media (max-width: 900px) {
+      .flowwow-shell {
+        width: min(100vw - 40px, 1320px);
+        margin-top: 96px;
+      }
+
+      .flowwow-intro {
+        margin-bottom: 36px;
+      }
+
+      .flowwow-copy {
+        margin-top: 44px;
+        font-size: 20px;
+      }
+
+      .flowwow-section {
+        margin-top: 88px;
+      }
+
+      .flowwow-preview {
+        width: 100%;
+      }
+
+      .flowwow-breakdown {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <main class="page flowwow-page">
+    <div class="site-nav-shell">
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="cases.html" aria-current="page">Кейсы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+
+    <div class="flowwow-shell">
+      <section class="flowwow-intro">
+        <h1 class="flowwow-title">Flowwow</h1>
+        <p class="flowwow-role">Роль на проекте: creative producer / compositing / cleanup</p>
+      </section>
+
+      <figure class="flowwow-hero">
+        <img src="public/cases/Flowwow/New/cover.png" alt="Flowwow commercial key visual">
+      </figure>
+
+      <p class="flowwow-copy">
+        Визуальные эффекты для рекламного ролика Flowwow, сервиса доставки цветов и подарков. CGI-окружение в стиле ретрофутуристической космической одиссеи: рукотворная поверхность планеты, игрушечный космический корабль, астероиды и звезды в форме печенья. Актёр из лайв-экшен съёмки, интегрированный в полностью CG-сцену — тёплую, тактильную и нарочито наивную.
+      </p>
+
+      <section class="flowwow-section flowwow-preview">
+        <figure class="flowwow-video">
+          <video src="public/cases/Flowwow/New/FLOWWOW.mp4" controls playsinline preload="metadata"></video>
+        </figure>
+      </section>
+
+      <section class="flowwow-section">
+        <div class="flowwow-breakdown">
+          <img src="public/cases/Flowwow/New/breakdown1.png" alt="Flowwow breakdown frame 1">
+          <img src="public/cases/Flowwow/New/breakdown2.png" alt="Flowwow breakdown frame 2">
+        </div>
+      </section>
+
+      <section class="flowwow-section">
+        <figure class="flowwow-motion">
+          <img src="public/cases/Flowwow/New/Comp_1.gif" alt="Flowwow compositing animation">
+        </figure>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
+
+
+
+

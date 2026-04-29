@@ -1,0 +1,294 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Яндекс — Волынкин Константин</title>
+  <meta name="description" content="Кейс Яндекс — creative producer, compositing, cleanup и motion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=45">
+  <style>
+    body {
+      background: #000000;
+    }
+
+    .yandex-page {
+      min-height: 100vh;
+      background: #000000;
+      color: #f6f6f6;
+      padding-bottom: 0;
+    }
+
+    .yandex-shell {
+      width: min(1518px, calc(100vw - 120px));
+      margin: 118px auto 0;
+    }
+
+    .yandex-intro {
+      margin: 0 0 54px;
+    }
+
+    .yandex-title {
+      margin: 0 0 10px;
+      color: #ffffff;
+      font-size: clamp(40px, 4.2vw, 54px);
+      line-height: 0.95;
+      font-weight: 700;
+      letter-spacing: -0.055em;
+      text-transform: uppercase;
+    }
+
+    .yandex-role {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: clamp(15px, 1vw, 18px);
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+    }
+
+    .yandex-hero,
+    .yandex-media {
+      margin: 0;
+    }
+
+    .yandex-hero img,
+    .yandex-media img,
+    .yandex-media video,
+    .yandex-stills img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .yandex-copy {
+      width: 100%;
+      margin: 82px 0 0;
+    }
+
+    .yandex-copy p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.33;
+      letter-spacing: -0.035em;
+      text-align: left;
+    }
+
+    .yandex-media {
+      margin-top: 132px;
+    }
+
+    .yandex-media + .yandex-media {
+      margin-top: 44px;
+    }
+
+    .yandex-media--small {
+      width: 50%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .yandex-stills {
+      margin-top: 132px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+    }
+
+    .yandex-media + .yandex-stills {
+      margin-top: 0;
+    }
+
+    .yandex-stills button {
+      display: block;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: zoom-in;
+    }
+
+    .yandex-stills img {
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .yandex-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 48px;
+      background: rgba(0, 0, 0, 0.9);
+    }
+
+    .yandex-lightbox.is-open {
+      display: flex;
+    }
+
+    .yandex-lightbox img {
+      width: auto;
+      max-width: 92vw;
+      max-height: 88vh;
+      object-fit: contain;
+    }
+
+    .yandex-lightbox-close {
+      position: absolute;
+      top: 28px;
+      right: 34px;
+      border: 0;
+      background: transparent;
+      color: #fff;
+      font: inherit;
+      font-size: 34px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    @media (max-width: 900px) {
+      .yandex-shell {
+        width: calc(100vw - 32px);
+        margin-top: 96px;
+      }
+
+      .yandex-intro {
+        margin-bottom: 38px;
+      }
+
+      .yandex-copy {
+        margin-top: 52px;
+      }
+
+      .yandex-media,
+      .yandex-stills {
+        margin-top: 80px;
+      }
+
+      .yandex-media + .yandex-stills {
+        margin-top: 0;
+      }
+
+      .yandex-media + .yandex-media {
+        margin-top: 28px;
+      }
+
+      .yandex-media--small {
+        width: 100%;
+      }
+
+      .yandex-stills {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <main class="page yandex-page">
+    <div class="site-nav-shell">
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="cases.html" aria-current="page">Кейсы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+
+    <div class="yandex-shell">
+      <header class="yandex-intro">
+        <h1 class="yandex-title">Яндекс</h1>
+        <p class="yandex-role">Роль на проекте: creative producer / compositin / cleanup / motion</p>
+      </header>
+
+      <figure class="yandex-hero">
+        <img src="public/cases/yandex-ai/cover.png" alt="Яндекс">
+      </figure>
+
+      <section class="yandex-copy" aria-label="Описание кейса">
+        <p>
+          Вместе с продакшном Red Pepper Film сделали видеоэксплейнер о том, какие фичи Яндекс добавил в определитель номера, чтобы сделать его ещё более удобным и полезным для пользователей.
+        </p>
+      </section>
+
+      <figure class="yandex-media">
+        <video src="public/cases/yandex-ai/video-second.mp4" controls playsinline preload="metadata"></video>
+      </figure>
+
+      <figure class="yandex-media yandex-media--small">
+        <img src="public/cases/yandex-ai/after-copy.gif" alt="Яндекс анимация">
+      </figure>
+
+      <figure class="yandex-media">
+        <img src="public/cases/yandex-ai/aoh-master-2.gif" alt="Яндекс AOH master">
+      </figure>
+
+      <section class="yandex-stills" aria-label="Стилшоты Яндекс">
+        <button type="button" data-lightbox-image="public/cases/yandex-ai/still1.png" aria-label="Открыть стилшот Яндекс 1">
+          <img src="public/cases/yandex-ai/still1.png" alt="Яндекс стилшот 1" loading="lazy">
+        </button>
+        <button type="button" data-lightbox-image="public/cases/yandex-ai/still2.png" aria-label="Открыть стилшот Яндекс 2">
+          <img src="public/cases/yandex-ai/still2.png" alt="Яндекс стилшот 2" loading="lazy">
+        </button>
+        <button type="button" data-lightbox-image="public/cases/yandex-ai/still3.png" aria-label="Открыть стилшот Яндекс 3">
+          <img src="public/cases/yandex-ai/still3.png" alt="Яндекс стилшот 3" loading="lazy">
+        </button>
+        <button type="button" data-lightbox-image="public/cases/yandex-ai/still4.png" aria-label="Открыть стилшот Яндекс 4">
+          <img src="public/cases/yandex-ai/still4.png" alt="Яндекс стилшот 4" loading="lazy">
+        </button>
+      </section>
+    </div>
+  </main>
+
+  <div class="yandex-lightbox" id="yandex-lightbox" aria-hidden="true">
+    <button class="yandex-lightbox-close" type="button" aria-label="Закрыть">×</button>
+    <img alt="">
+  </div>
+
+  <script>
+    const lightbox = document.getElementById("yandex-lightbox");
+    const lightboxImage = lightbox ? lightbox.querySelector("img") : null;
+    const lightboxClose = lightbox ? lightbox.querySelector(".yandex-lightbox-close") : null;
+
+    function closeLightbox() {
+      if (!lightbox || !lightboxImage) return;
+      lightbox.classList.remove("is-open");
+      lightbox.setAttribute("aria-hidden", "true");
+      lightboxImage.src = "";
+      lightboxImage.alt = "";
+    }
+
+    document.querySelectorAll("[data-lightbox-image]").forEach((button) => {
+      button.addEventListener("click", () => {
+        if (!lightbox || !lightboxImage) return;
+        const image = button.querySelector("img");
+        lightboxImage.src = button.dataset.lightboxImage;
+        lightboxImage.alt = image ? image.alt : "";
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+      });
+    });
+
+    if (lightboxClose) {
+      lightboxClose.addEventListener("click", closeLightbox);
+    }
+
+    if (lightbox) {
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) closeLightbox();
+      });
+    }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeLightbox();
+    });
+  </script>
+</body>
+</html>
+
+
+
+

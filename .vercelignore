@@ -1,0 +1,23 @@
+.git
+.env
+*.env
+telegram_gemini_bot/
+
+# Local server/runtime files
+.server*
+.http-*
+.ps-http.*
+.static-server.*
+*.log
+*.pid
+*.tmp
+.tmp-serve-*.ps1
+serve.ps1
+
+# Design/reference exports and temporary renders
+*.figma.html
+*.pdf
+tmp*/
+tmp*
+*_ref*
+grinvich_ref*

@@ -1,0 +1,209 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avito Tech Conf — Волынкин Константин</title>
+  <meta
+    name="description"
+    content="Кейс Avito Tech Conf — creative production, art-direction и motion edit."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css?v=45">
+  <style>
+    body {
+      background: #000000;
+    }
+
+    .avito-page {
+      min-height: 100vh;
+      background: #000000;
+      padding-bottom: 0;
+    }
+
+    .avito-shell {
+      width: min(1518px, calc(100vw - 120px));
+      margin: 118px auto 0;
+    }
+
+    .avito-intro {
+      margin: 0 0 54px;
+    }
+
+    .avito-title {
+      margin: 0 0 10px;
+      color: #ffffff;
+      font-size: clamp(40px, 4.2vw, 54px);
+      line-height: 0.95;
+      font-weight: 700;
+      letter-spacing: -0.055em;
+      text-transform: uppercase;
+    }
+
+    .avito-role {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: clamp(15px, 1vw, 18px);
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+    }
+
+    .avito-hero,
+    .avito-media,
+    .avito-sequence,
+    .avito-final {
+      margin: 0;
+    }
+
+    .avito-hero {
+      width: 66.666%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .avito-hero img,
+    .avito-media img,
+    .avito-media video,
+    .avito-sequence img,
+    .avito-final img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .avito-media video {
+      background: #111111;
+    }
+
+    .avito-gif {
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .avito-copy {
+      width: 100%;
+      margin: 41px 0 0;
+    }
+
+    .avito-copy p {
+      margin: 0;
+      width: 100%;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: clamp(18px, 1.15vw, 24px);
+      line-height: 1.35;
+      font-weight: 400;
+      letter-spacing: -0.035em;
+      text-align: left;
+    }
+
+    .avito-media,
+    .avito-sequence,
+    .avito-final {
+      margin-top: 132px;
+    }
+
+    .avito-sequence {
+      display: grid;
+      gap: 0;
+    }
+
+    .avito-final {
+      padding-bottom: 0;
+    }
+
+    @media (max-width: 900px) {
+      .avito-shell {
+        width: min(100vw - 40px, 1518px);
+        margin-top: 96px;
+      }
+
+      .avito-intro {
+        margin-bottom: 38px;
+      }
+
+      .avito-copy {
+        margin-top: 24px;
+      }
+
+      .avito-copy p {
+        font-size: 20px;
+      }
+
+      .avito-media,
+      .avito-sequence,
+      .avito-final {
+        margin-top: 88px;
+      }
+
+      .avito-gif {
+        width: 100%;
+      }
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <main class="page avito-page">
+    <div class="site-nav-shell">
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="cases.html" aria-current="page">Кейсы</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+
+    <div class="avito-shell">
+      <header class="avito-intro">
+        <h1 class="avito-title">AVITO TECH CONF</h1>
+        <p class="avito-role">Роль на проекте: creative producer / art-direction / motion edit</p>
+      </header>
+
+      <figure class="avito-hero">
+        <img src="public/cases/avito-tech-conf-ai/cover.png" alt="Avito Tech Conf">
+      </figure>
+
+      <section class="avito-copy" aria-label="Описание кейса">
+        <p>
+          Avito Tech Conf — конференция для технологических лидеров и менеджеров. Визуальный язык проекта строился вокруг объемной 3D-типографики и хромированных абстрактных форм в фирменной палитре Avito.<br>
+          Моя зона ответственности: сторителлинг ролика на основе готового key visual, моушн-эдит, 2D-моушн, контроль производства всего моушн-контента для мероприятия, а так же вся коммуникация с клиентом на всех этапах работы.
+        </p>
+      </section>
+
+      <figure class="avito-media">
+        <video src="public/cases/avito-tech-conf-ai/intro.mp4" poster="public/cases/avito-tech-conf-ai/video-cover.png" controls playsinline preload="metadata"></video>
+      </figure>
+
+      <figure class="avito-media avito-gif">
+        <img src="public/cases/avito-tech-conf-ai/intro.gif" alt="Avito Tech Conf intro animation">
+      </figure>
+
+      <section class="avito-sequence" aria-label="Avito Tech Conf stills">
+        <img src="public/cases/avito-tech-conf-ai/1.png" alt="Avito Tech Conf image 1">
+        <img src="public/cases/avito-tech-conf-ai/2.png" alt="Avito Tech Conf image 2">
+        <img src="public/cases/avito-tech-conf-ai/3.png" alt="Avito Tech Conf image 3">
+        <img src="public/cases/avito-tech-conf-ai/4.png" alt="Avito Tech Conf image 4">
+      </section>
+
+      <figure class="avito-media">
+        <video src="public/cases/avito-tech-conf-ai/speaker.mp4" controls playsinline preload="metadata"></video>
+      </figure>
+
+      <figure class="avito-final">
+        <img src="public/cases/avito-tech-conf-ai/6.png" alt="Avito Tech Conf final image">
+      </figure>
+    </div>
+  </main>
+
+</body>
+</html>
+
+
+
+
