@@ -9,6 +9,11 @@
     const options = opts || {};
     const classes = className ? ` class="${className}"` : "";
 
+    if (media.type === "youtube") {
+      const title = media.title ? ` title="${media.title}"` : ' title="YouTube video"';
+      return `<iframe${classes} src="${media.src}"${title} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    }
+
     if (media.type === "video") {
       const poster = media.poster ? ` poster="${media.poster}"` : "";
       const autoplay = options.autoplay

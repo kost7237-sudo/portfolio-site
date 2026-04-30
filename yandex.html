@@ -55,11 +55,17 @@
 
     .yandex-hero img,
     .yandex-media img,
+    .yandex-media iframe,
     .yandex-media video,
     .yandex-stills img {
       display: block;
       width: 100%;
       height: auto;
+    }
+
+    .yandex-media iframe,
+    .yandex-media video {
+      aspect-ratio: 16 / 9;
     }
 
     .yandex-copy {
@@ -215,7 +221,14 @@
       </section>
 
       <figure class="yandex-media">
-        <video src="public/cases/yandex-ai/video-second.mp4" controls playsinline preload="metadata"></video>
+        <iframe
+          src="https://www.youtube.com/embed/kHUprUhaZDk"
+          title="Яндекс"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
       </figure>
 
       <figure class="yandex-media yandex-media--small">

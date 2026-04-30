@@ -45,9 +45,11 @@ a {
 }
 
 img,
+iframe,
 video {
   display: block;
   width: 100%;
+  border: 0;
 }
 
 .page {
@@ -73,9 +75,9 @@ video {
   pointer-events: none;
   min-height: calc(var(--nav-top) + var(--nav-height) + 18px);
   align-items: flex-start;
-  background: rgba(255, 255, 255, 0.001);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
 }
 
 .site-nav {
@@ -197,7 +199,7 @@ video {
 
 .contacts-title {
   margin: 0;
-  font-size: clamp(44px, 5.6vw, 66px);
+  font-size: clamp(40px, 5vw, 60px);
   line-height: 0.98;
   letter-spacing: -0.05em;
   font-weight: 700;
@@ -212,7 +214,7 @@ video {
 .contacts-line {
   margin: 0;
   color: var(--muted);
-  font-size: 20px;
+  font-size: 18px;
   line-height: 1.35;
   letter-spacing: -0.025em;
 }
@@ -376,8 +378,10 @@ video {
 }
 
 .project-hero img,
+.project-hero iframe,
 .project-hero video,
 .gr-block img,
+.gr-preview iframe,
 .gr-preview video,
 .gr-site img {
   width: 100%;
@@ -650,6 +654,76 @@ video {
   padding-bottom: 160px;
 }
 
+@media (max-width: 720px) {
+  .site-nav-shell {
+    padding-top: 26px;
+    padding-bottom: 14px;
+    min-height: 104px;
+  }
+
+  .site-nav {
+    gap: 12px 18px;
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  .home-hero {
+    width: 100%;
+    margin-top: 152px;
+  }
+
+  .home-title {
+    width: min(100%, 320px);
+    font-size: clamp(28px, 8.2vw, 38px);
+    line-height: 1.02;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .home-role {
+    margin-top: 8px;
+    padding: 0 12px;
+    font-size: 15px;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+
+  .home-reel {
+    width: min(100%, calc(100vw - 32px));
+    margin-top: 40px;
+  }
+
+  .home-reel-media,
+  .home-reel video {
+    width: 100%;
+  }
+
+  .home-reel-caption {
+    margin-top: 10px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-nav-shell {
+    min-height: 112px;
+  }
+
+  .site-nav {
+    gap: 10px 16px;
+    font-size: 13px;
+  }
+
+  .home-hero {
+    margin-top: 164px;
+  }
+
+  .home-title {
+    width: min(100%, 280px);
+    font-size: clamp(26px, 8.8vw, 34px);
+  }
+}
+
 .gr-case-shell {
   width: 100vw;
   margin: 88px auto 0;
@@ -752,6 +826,12 @@ video {
   aspect-ratio: 16 / 9;
   object-fit: cover;
   background: var(--panel);
+}
+
+.gr-case-preview iframe {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
 }
 
 .gr-case-collaboration {

@@ -35,7 +35,7 @@ window.SITE_DATA = {
       slug: "yandex",
       title: "Яндекс",
       cover: { type: "image", src: "public/cases/%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81/1.png" },
-      hero: { type: "video", src: "public/cases/%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81/IMG_2230.MP4", poster: "public/cases/%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81/1.png" },
+      hero: { type: "youtube", src: "https://www.youtube.com/embed/kHUprUhaZDk", title: "Яндекс" },
       description: [],
       gallery: [
         { type: "image", src: "public/cases/%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81/1.png", orientation: "landscape" },
@@ -125,7 +125,7 @@ window.SITE_DATA = {
       slug: "dom",
       title: "Дом",
       cover: { type: "image", src: "public/cases/%D0%94%D0%BE%D0%BC/1%204.png" },
-      hero: { type: "video", src: "public/cases/%D0%94%D0%BE%D0%BC/dom_30sec_dir_newairport%201%20logo.mp4", poster: "public/cases/%D0%94%D0%BE%D0%BC/1%204.png" },
+      hero: { type: "video", src: "public/cases/%D0%94%D0%BE%D0%BC/dom_30sec_dir_newairport%201%20logo2.mp4", poster: "public/cases/%D0%94%D0%BE%D0%BC/1%204.png" },
       description: [],
       gallery: [
         { type: "image", src: "public/cases/%D0%94%D0%BE%D0%BC/1%204.png", orientation: "landscape" },
