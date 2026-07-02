@@ -2,7 +2,7 @@ window.SITE_DATA = {
   featuredReel: {
     media: {
       type: "video",
-      src: "public/assets/Reel_new_vers.mp4"
+      src: "public/assets/reel_master2.mp4"
     }
   },
   cases: [
